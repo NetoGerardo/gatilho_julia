@@ -1,0 +1,28 @@
+{
+  "name": "api-excel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "googleapis": "^148.0.0",
+    "luxon": "^3.6.1",
+    "moment-timezone": "^0.5.48",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.14.1",
+    "node-cron": "^4.1.0",
+    "pg": "^8.16.0",
+    "pg-hstore": "^2.3.4",
+    "readline-sync": "^1.4.10",
+    "sequelize": "^6.37.7"
+  }
+}

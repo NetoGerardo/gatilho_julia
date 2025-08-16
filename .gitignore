@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Logs
+logs
+*.log
+*.log.*
+
+# Sequelize
+sequelize-debug.log
+
+# IDEs e editores
+.vscode/
+.idea/
+.DS_Store
+
+# Sistemas operacionais
+Thumbs.db
+.DS_Store
