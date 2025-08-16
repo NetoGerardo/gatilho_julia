@@ -70,10 +70,34 @@ async function checkEmails(assunto) {
 }
 
 function enviarNotificacaoWpp() {
-
     let data = {
         number: "558897863204",
         text: `*Já temos estoque de "French Avenue - Vulcan Feu (100 ML)*\n\nhttps://www.thekingofparfums.com.br/produtos/french-avenue-vulcan-feu/?utm_source=email&utm_medium=stockalarm&utm_campaign=restock`,
+        key: "auth-#64123411234"
+    }
+
+    var config = {
+        method: "post",
+        url: "http://212.90.120.53:3334/wpp/api/group/send/texto",
+        data: data,
+        headers: {
+            "api_token": "auth-#65hs01k39akdka121",
+        },
+    };
+
+    axios(config)
+        .then((response) => {
+            console.log("👍 Notificação enviada");
+        }).catch(function (error) {
+
+            console.log(error);
+        });
+}
+
+function testeConexao() {
+    let data = {
+        number: "558897863204",
+        text: `Conexão do monitorador de e-mails ✅`,
         key: "auth-#64123411234"
     }
 
@@ -103,4 +127,8 @@ checkEmails(titulo_email);
 
 cron.schedule('*/20 * * * * *', () => {
     checkEmails(titulo_email);
+});
+
+cron.schedule('0 5 * * *', () => {
+    testeConexao();
 });
